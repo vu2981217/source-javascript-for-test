@@ -1,0 +1,95 @@
+# ==============================
+# Dependencies
+# ==============================
+node_modules/
+jspm_packages/
+bower_components/
+
+# ==============================
+# Log của package manager
+# ==============================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-store/
+.npm/
+
+# Yarn (bỏ comment nếu KHÔNG dùng Yarn Zero-Installs)
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# ==============================
+# Build & output
+# ==============================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+.output/
+.vercel/
+.netlify/
+.turbo/
+.parcel-cache/
+.cache/
+.angular/
+
+# ==============================
+# Test & coverage
+# ==============================
+coverage/
+.nyc_output/
+*.lcov
+
+# ==============================
+# Linter & công cụ
+# ==============================
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+.rpt2_cache/
+.rts2_cache_*/
+
+# ==============================
+# Biến môi trường & bí mật
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================
+# Log & file tạm
+# ==============================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.tgz
+
+# ==============================
+# Hệ điều hành
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+
+# ==============================
+# Trình soạn thảo / IDE
+# ==============================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
