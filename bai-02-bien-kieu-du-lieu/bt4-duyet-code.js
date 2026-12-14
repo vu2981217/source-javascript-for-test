@@ -1,0 +1,11 @@
+const baseUrl = 'https://crm.anhtester.com';
+const loginUrl = `${baseUrl}/admin/authentication`;
+const rawHeading = '\n            Login        ';
+const quantityText = '10';
+let retryCount = 0;
+console.log(loginUrl);
+console.log((rawHeading.replaceAll('\n','').trim()) === 'Login');
+console.log(Number(quantityText) + 5);
+console.log(Number('900') > Number('1250'));
+retryCount++;
+console.log(retryCount);

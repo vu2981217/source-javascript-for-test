@@ -1,0 +1,11 @@
+console.log('Remember me'.split(' ').length);
+console.log(1 + 2 + '3');
+console.log('1' + 2 + 3);
+console.log('5' * '2');
+console.log('a' === 'A');
+console.log('Login' !== 'login');
+console.log(0.1 + 0.2 === 0.3);
+console.log('a-b-c'.replace('-', ''));
+console.log('Remember me'.split(' ').length);
+console.log(typeof Number('abc'));
+console.log(true && false || true);
