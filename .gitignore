@@ -93,3 +93,7 @@ Desktop.ini
 .idea/
 *.swp
 *.swo
+
+
+temp/
+sample1.txt
