@@ -95,5 +95,8 @@ Desktop.ini
 *.swo
 
 
-temp/
-sample1.txt
+
+node_module/
+.env
+reports/
+
