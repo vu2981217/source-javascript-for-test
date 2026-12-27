@@ -31,3 +31,7 @@ function checkStatus(code) {
 
 console.log(checkStatus(503));
 console.log(checkStatus(200));
+
+//Thiếu return thì hàm trả undefined, và JavaScript không báo lỗi
+//return dừng hàm ngay. 
+//Với 503, hàm trả kết quả ở if đầu tiên, các dòng sau không chạy.
